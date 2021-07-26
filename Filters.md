@@ -11,6 +11,7 @@
 ### darken
 
 # Simplify Colors
+this filter can have wildly different results depending on the input image
 ### wheely balanced
 
 ### grayscale

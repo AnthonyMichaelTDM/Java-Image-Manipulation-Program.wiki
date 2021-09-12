@@ -34,6 +34,6 @@ plus : removes duplicates from list of colors used to find 5 color summary
 ### faithful+
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful+.jpg)
 ### balance
-![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful-balance.jpg)
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-balance.jpg)
 ### balance+
-![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful-balance+.jpg)
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-balance+.jpg)

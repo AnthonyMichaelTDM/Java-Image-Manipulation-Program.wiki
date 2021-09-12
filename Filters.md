@@ -26,14 +26,14 @@ this filter can have wildly different results depending on the input image
 ### grayscale
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-wheel-grayscale.jpg)
 ## brief explanation on the 4 faithful plus and balance filters
-plus : removes duplicates from list of colors used to find 5 color summary
-
+faithful : sort colors by colors integer representation
 balance : sort colors by hue when finding 5 color summary
+plus : removes duplicates from list of colors used to find 5 color summary
 ### faithful
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful.jpg)
 ### faithful+
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful+.jpg)
-### faithful-balance
+### balance
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful-balance.jpg)
-### faithful-balance+
+### balance+
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful-balance+.jpg)

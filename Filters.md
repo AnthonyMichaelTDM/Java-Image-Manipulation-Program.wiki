@@ -25,10 +25,17 @@ this filter can have wildly different results depending on the input image
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-wheel.jpg)
 ### grayscale
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-wheel-grayscale.jpg)
-## brief explanation on the 4 faithful plus and balance filters
-faithful : sort colors by colors integer representation
-balance : sort colors by hue when finding 5 color summary
-plus : removes duplicates from list of colors used to find 5 color summary
+## brief explanation on the primary algorithms
+faithful: sort colors by colors integer representation
+
+balance: sort colors by hue when finding 5 color summary
+
+zed: sort by z-score of colors
+
+SD+mean: creates the 5 colors based on the mean +- multiples of the Standard Deviation of all colors in the image
+
+plus: removes duplicates from the list of colors used to find 5 color summary
+
 ### faithful
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-faithful.jpg)
 ### faithful+
@@ -37,3 +44,9 @@ plus : removes duplicates from list of colors used to find 5 color summary
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-balance.jpg)
 ### balance+
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-balance+.jpg)
+### SD+mean
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-SD+mean.jpg)
+### zed
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-zed.jpg)
+### zed+
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-zed+.jpg)

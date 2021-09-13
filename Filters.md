@@ -21,10 +21,11 @@ auto-tolerance enabled, grayscale output disabled
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-dark.jpg)
 # Simplify Colors
 this filter can have wildly different results depending on the input image
-### wheely balanced
+### rainbow
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-wheel.jpg)
 ### grayscale
-![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-wheel-grayscale.jpg)
+uses the output from SD+mean, and grayscales it
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-grayscale.jpg)
 ## brief explanation on the primary algorithms
 faithful: sort colors by colors integer representation
 

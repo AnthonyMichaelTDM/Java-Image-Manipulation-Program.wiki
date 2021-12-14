@@ -51,3 +51,8 @@ plus: removes duplicates from the list of colors used to find 5 color summary
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-zed.jpg)
 ### zed+
 ![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-zed+.jpg)
+
+# K-Means color simplification
+
+uses the k-means clustering algorithm to find n of the most prevalent color clusters
+![ ](https://github.com/AnthonyMichaelTDM/Java-Image-Manipulation-Program/blob/master/Wiki-Images/BsSfa1-kmeans.jpg)
